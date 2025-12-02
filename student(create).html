@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Student - DBMS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Add New Student</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="student(view).php">View Students</a>
+</nav>
+
+<div class="container">
+  <h2>Student Registration Form</h2>
+  <form action="submit.php" method="post">
+    <input type="text" name="firstName" placeholder="Student First Name" required autocomplete="off">
+    <input type="text" name="lastName" placeholder="Student Last Name" required autocomplete="off">
+    <input type="text" name="matric" placeholder="Matric Number" required autocomplete="off">
+    <input type="text" name="level" placeholder="Level" required autocomplete="off">
+    <select name="program" autocomplete="off">
+      <option>Select Program</option>
+      <option>Computer Science</option>
+      <option>Software Engineering</option>
+      <option>Information Technology</option>
+      <option>Cyber Secutity</option>
+      <option>Medicine</option>
+      <option>Engineering</option>
+      <option>Business Administration</option>
+      <option>Accounting</option>
+      <option>Law</option>
+      <option>Architecture</option>
+    </select>
+    <input type="email" name="email" placeholder="Email Address" autocomplete="off">
+    <input type="text" name="phone" placeholder="Contact Number" autocomplete="off">
+    <button class="btn" name="submit">Save Student</button>
+  </form>
+</div>
+
+</body>
+</html>
